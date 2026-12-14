@@ -10,40 +10,54 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3
 #EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Channel One (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/4.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [cdn8.1internet.tv]
+https://cdn8.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [cdn8.1internet.tv]
+https://cdn8.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [cdn2.1internet.tv]
+https://cdn2.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [1tv-live-gcore.servicecdn.ru]
+https://1tv-live-gcore.servicecdn.ru/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [1tv-live-gcore.servicecdn.ru]
+https://1tv-live-gcore.servicecdn.ru/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Первый канал — эфир DASH [cdn2.1internet.tv]
+https://cdn2.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал",Channel One (480p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 tvg-id="KrikTV.ru@SD" tvg-logo="https://i.imgur.com/rtuChZR.png" group-title="Информационные каналы России",Krik-TV (1080p)
-http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Информационные каналы России",Mir 24 (1080p)
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
-https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 tvg-id="Izvestia.ru@SD" tvg-logo="https://i.imgur.com/r5HzA6J.png" group-title="Информационные каналы России",Izvestia (1080p)
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="KrikTV.ru@SD" tvg-logo="https://i.imgur.com/rtuChZR.png" group-title="Информационные каналы России",Krik-TV (1080p)
+http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Информационные каналы России",Mir 24 (1080p)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="RTBalkan.ru" group-title="Информационные каналы России",RT Balkan (1080p)
 https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (1080p)
-https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
-#EXTINF:-1 tvg-id="RTArabic.ru" group-title="Информационные каналы России",RT Arabic (1080p)
-https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-id="RTArabic.ru" group-title="Информационные каналы России",RT Arabic (1080p)
-https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+#EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (1080p)
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+#EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="Информационные каналы России",RT Balkan (1080p)
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (1080p)
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
-#EXTINF:-1 tvg-id="CurrentTimeTV.cz@SD" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Информационные каналы России",Current Time TV (1080p)
-https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="RTArabic.ru" group-title="Информационные каналы России",RT Arabic (1080p)
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+#EXTINF:-1 tvg-id="RTArabic.ru" group-title="Информационные каналы России",RT Arabic (1080p)
+https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="360News.ru" group-title="Информационные каналы России",360° News (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz@SD" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="Информационные каналы России",Current Time TV (1080p)
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 #EXTINF:-1 tvg-id="360News.ru@SD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Информационные каналы России",360° News (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
-#EXTINF:-1 tvg-id="360.ru@SD" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Информационные каналы России",360° (1080p)
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru" group-title="Информационные каналы России",RBK-TV (1080p)
 http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="360.ru@SD" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Информационные каналы России",360° (1080p)
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (1080p)
 https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (1080p)
@@ -52,104 +66,105 @@ https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Информационные каналы России",Euronews Russian (720p)
-https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="Tolk.ru" group-title="Информационные каналы России",Tolk (720p)
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Tolk.ru@HD" tvg-logo="https://i.imgur.com/l7JZ79P.png" group-title="Информационные каналы России",Tolk (720p)
-http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="Информационные каналы России",RT Balkan (1080p)
-https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru@SD" tvg-logo="https://i.imgur.com/iwWxkl6.png" group-title="Информационные каналы России",Sochi24 (720p)
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Информационные каналы России",Euronews Russian (720p)
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="Astrahan24.ru@SD" tvg-logo="https://i.imgur.com/9WcnjQN.png" group-title="Информационные каналы России",Astrahan 24 (720p)
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tula/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tumen/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Tolk.ru@HD" tvg-logo="https://i.imgur.com/l7JZ79P.png" group-title="Информационные каналы России",Tolk (720p)
+http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru" group-title="Информационные каналы России",RBK-TV (576p)
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-id="Crimea24.ru@SD" tvg-logo="https://i.imgur.com/k4C0uvp.png" group-title="Информационные каналы России",Crimea 24 (576p)
+https://streaming.televizor-24-tochka.ru/live/28.m3u8
+#EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru@SD" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="Информационные каналы России",Pervyy Respublikanskiy (576p)
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/saransk/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (576p)
 https://streaming.thestream.cyou/live/46.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/saratov/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/30.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kursk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/birobidgan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kazan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vologda/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/orel/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/omsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/penza/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/perm/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nazran/russia24-sd/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/10.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/birobidgan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/kirov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/maykop/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/orel/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/kazan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/omsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/magadan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/penza/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/elista/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/perm/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/pskov/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
@@ -157,264 +172,255 @@ https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kirov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/saransk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://streaming.televizor-24-tochka.ru/live/30.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/magadan/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/samara/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/maykop/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/salehad/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/spb/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/chita/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/saratov/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/10.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ufa/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/sochi/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ufa/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/tumen/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/vologda/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/salehad/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/samara/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/spb/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia24-sd/index.m3u8
-#EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru@SD" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="Информационные каналы России",Pervyy Respublikanskiy (576p)
-https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/tambov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/sochi/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/tver/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia24-sd/index.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (576p)
 https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
-#EXTINF:-1 tvg-id="OplotTV.ru@Khartsyzsk" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="Информационные каналы России",Oplot TV (1080p) [Geo-blocked]
-http://31.131.141.195:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="NovorossiyaTV.ru@SD" tvg-logo="https://i.imgur.com/ijmf0bV.png" group-title="Информационные каналы России",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 tvg-id="OplotTV.ru@SD" tvg-logo="https://i.imgur.com/RvUkId2.png" group-title="Информационные каналы России",Oplot TV SD (1080p) [Geo-blocked]
 http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" group-title="Информационные каналы России",RT en Espanol (1080p)
 http://168.196.127.137:6001/play/a0a9/index.m3u8
-#EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
-http://186.33.57.100:8000/play/a2sl/index.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru" group-title="Информационные каналы России",Crimea 24
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:-1 tvg-id="RT.ru" group-title="Информационные каналы России",RT (1080p)
+http://186.33.57.100:8000/play/a2sl/index.m3u8
 #EXTINF:-1 tvg-id="Millet.ru@SD" tvg-logo="https://i.imgur.com/hUjLRLy.png" group-title="Информационные каналы России",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 tvg-id="Legendarnyy24.ru@SD" tvg-logo="https://i.imgur.com/z9t6x8B.png" group-title="Информационные каналы России",Legendarnyy 24
 https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (1080p)
-https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (720p)
-https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (576p)
 https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (1080p)
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="Moskva24.ru" group-title="Информационные каналы России",Moskva 24 (576p)
-https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
-#EXTINF:-1 tvg-id="VestiFM.ru@HD" tvg-logo="https://i.imgur.com/ZBHqSZj.png" group-title="Информационные каналы России",Vesti FM (720p)
-https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Информационные каналы России",Russia-24 (1080p)
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1 tvg-id="Moskva24.ru" group-title="Информационные каналы России",Moskva 24 (720p)
 https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" group-title="Информационные каналы России",Russia-24 (720p)
+https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
+#EXTINF:-1 tvg-id="VestiFM.ru@HD" tvg-logo="https://i.imgur.com/ZBHqSZj.png" group-title="Информационные каналы России",Vesti FM (720p)
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 tvg-id="Moskva24.ru" group-title="Информационные каналы России",Moskva 24 (576p)
+https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 2)
-https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 3)
-https://live-gtrk.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 1)
-https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8
+http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
+http://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 2)
+https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 3)
+https://live-gtrk.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="РТР (Россия-1)",Россия 1 (зона 1)
+https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 (1080p)
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="RTRPlaneta.ru" group-title="РТР (Россия-1)",RTR-Planeta (720p)
 https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8
 #EXTINF:-1 tvg-id="RTRPlaneta.ru" group-title="РТР (Россия-1)",RTR-Planeta (720p)
@@ -425,81 +431,81 @@ https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=5
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 http://109.207.243.18/2/index.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="РТР (Россия-1)",RTR-Planeta Asia (576p)
+https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nazran/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/elista/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/salehad/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tumen/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ufa/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/salehad/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/elista/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/samara/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/tumen/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
 https://live-gtrk.smotrim.ru/vgtrk/sochi/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="РТР (Россия-1)",RTR-Planeta Asia (576p)
-https://streaming.televizor-24-tochka.ru/live/211.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/ufa/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (576p)
+https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia1-sd/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="РТР (Россия-1)",Russia-1 (1080p)
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus9" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +9 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus4" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +4 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus1" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +1 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus8" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +8 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus7" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +7 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus3" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +3 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus4" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +4 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus9" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +9 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus7" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +7 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus1" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +1 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus2" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +2 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus6" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="РТР (Россия-1)",Russia-1 +6 (1080p)
@@ -508,7 +514,9 @@ https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
 https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru" group-title="ok.ru (Первый канал)",Первый канал. Прямой эфир
 #EXTVLCOPT:http-referrer=https://ok.ru/video/1115050286838
-https://vsd181.okcdn.ru/hls/528984312566.m3u8/sig/u39LVZ5vFMw/expires/1797355837910/srcIp/95.65.92.176/urls/176.112.172.107/clientType/0/srcAg/CHROME/mid/1115050286838/video.m3u8?p
+https://vsd269.okcdn.ru/hls/528984312566.m3u8/sig/IJwr1tmT6rg/expires/1797359602802/srcIp/95.65.92.176/urls/178.237.23.61/clientType/0/srcAg/CHROME/mid/1115050286838/video.m3u8?p
+#EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="Animation",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="Tooku.ru@SD" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" group-title="Animation;Kids",Tooku (1080p)
@@ -521,16 +529,14 @@ https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Classic",ANTENNA 80s Movies
 https://live.antenna-tv.com/80s/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="Classic",ANTENNA Hollywood Classics
-https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANoir.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="Classic",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-logo="https://patefona.com/img/icon-512.png" group-title="Classic;Culture",Patefona TV (720p)
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Classic;Movies",Smotrim 100% Klassika (1080p)
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="Comedy",ANTENNA Action Comedy
-https://live.antenna-tv.com/komedii-boeviki/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAComedy.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="Comedy",ANTENNA Comedy
-https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="Comedy",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 #EXTINF:-1 tvg-id="TvoyeTVYumor.ru@SD" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" group-title="Comedy",Tvoye TV Yumor (1080p)
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenReceptyGurmana.ru@HD" tvg-logo="https://i.imgur.com/wR0pvRc.png" group-title="Cooking",City Eden Recepty Gurmana [Not 24/7]
@@ -585,8 +591,6 @@ https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=20
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" tvg-logo="https://i.imgur.com/KDZvt0Q.png" group-title="Entertainment",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1 tvg-id="ANTENNAFamily.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="Family",ANTENNA Family
-https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="555.ru@SD" tvg-logo="https://i.imgur.com/JQZkxeA.png" group-title="General",555 (720p)
 http://trk555.tv:8888/live
 #EXTINF:-1 tvg-id="6TVGorlovka.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/TV_6_HD_%E2%80%93_logo.png" group-title="General",6 TV Gorlovka (720p) [Geo-blocked]
@@ -753,6 +757,8 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="CityEdenTV.ru@HD" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="General;Religious",City Eden TV [Not 24/7]
 https://cityeden.catcast.tv/content/34246/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="Kids",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids",Carousel (1080p)
@@ -779,28 +785,14 @@ http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-id="OtkritiymirZdorove.ru@SD" tvg-logo="https://i.imgur.com/7orZOJA.png" group-title="Lifestyle",Otkritiy mir. Zdorove (576p)
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="Movies",ANTENNA 2000s Movies
-https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="Movies",ANTENNA Adventure
 https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="Movies",ANTENNA Amoral
-https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="Movies",ANTENNA China & Hong Kong
-https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="Movies",ANTENNA Crime
-https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="Movies",ANTENNA Disaster Movies
-https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="Movies",ANTENNA Epics & Legends
-https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="Movies",ANTENNA Fantasy
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="Movies",ANTENNA German Cinema
-https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="Movies",ANTENNA Korean Cinema
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="Movies",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWar.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="Movies",ANTENNA War
 https://live.antenna-tv.com/voennye/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="Movies",ANTENNA Westerns
-https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.ru@HD" tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="Movies",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Movies",City Eden KinoAction [Not 24/7]
@@ -835,8 +827,6 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinoseriya.ru@SD" tvg-logo="https://i.imgur.com/iao7zLZ.png" group-title="Movies",Kinoseriya (576p)
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-logo="https://i.imgur.com/xyztpBf.png" group-title="Movies",Muzhskoy HD (1080p)
-https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Movies",Nashe Novoe Kino (576p)
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" group-title="Movies",Novosilky TV (720p)
@@ -889,6 +879,8 @@ https://kino-1.catcast.tv/content/37739/index.m3u8
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music",Shanson TV SD (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="SONGTVRussia.ru@SD" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="Music",SONGTV Russia
+https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 #EXTINF:-1 tvg-id="StranaFM.ru@SD" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="Music",Strana FM (720p)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="Music",VIVA Russia (1080p)
@@ -903,8 +895,6 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel9.il@SD" tvg-logo="https://i.imgur.com/pttM3KQ.png" group-title="News",Channel 9 (Israel) (1080p)
 https://contact.gostreaming.tv/Con-11/index.m3u8
-#EXTINF:-1 tvg-id="Crimea24.ru@SD" tvg-logo="https://i.imgur.com/k4C0uvp.png" group-title="News",Crimea 24 (576p)
-https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 tvg-id="DW.de@Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="News",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="News",FREEDOM (1080p)
@@ -987,6 +977,8 @@ https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Sports",MMA-TV.com (1080p)
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-id="Sportivnyy.ru@SD" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Sports",Sportivnyy (1080p)
+https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="Volleyball.ru@SD" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Sports",Volleyball (1080p)
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 tvg-id="Vkus.ru@SD" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" group-title="Travel",Vkus (576p)
