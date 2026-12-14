@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS [cdn03.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-12h.m3u8?cdn=https://cdn03.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272908&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS [cdn2.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-4h.m3u8?cdn=https://cdn2.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS [cdn03.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-12h.m3u8?cdn=https://cdn03.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272908&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS [cdn01.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-12h.m3u8?cdn=https://cdn01.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272908&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS [cdn01.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-12h.m3u8?cdn=https://cdn01.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272908&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS [cdn2.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-4h.m3u8?cdn=https://cdn2.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS [1tv-live-gcore.servicecdn.ru]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-4h.m3u8?cdn=https://1tv-live-gcore.servicecdn.ru&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS [1tv-live-gcore.servicecdn.ru]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-4h.m3u8?cdn=https://1tv-live-gcore.servicecdn.ru&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS (аудио) [cdn2.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-4h-audio.m3u8?cdn=https://cdn2.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS (аудио) [cdn2.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-4h-audio.m3u8?cdn=https://cdn2.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS (аудио) [cdn8.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-12h-audio.m3u8?cdn=https://cdn8.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS (аудио) [cdn8.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-12h-audio.m3u8?cdn=https://cdn8.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS (аудио) [1tv-live-gcore.servicecdn.ru]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-12h-audio.m3u8?cdn=https://1tv-live-gcore.servicecdn.ru&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DVR 12ч HLS (аудио) [1tv-live-gcore.servicecdn.ru]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-12h-audio.m3u8?cdn=https://1tv-live-gcore.servicecdn.ru&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS (аудио) [cdn8.1internet.tv]
+https://mobdrm.1tv.ru/hls-live3/streams/1tv-dvr/1tv-4h-audio.m3u8?cdn=https://cdn8.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир HLS (аудио) [cdn8.1internet.tv]
+https://mobdrm.1tv.ru/hls-live2/streams/1tv-dvr/1tv-4h-audio.m3u8?cdn=https://cdn8.1internet.tv&netprav=/hls-vod4/streams/1tv/internet-not-allowed-,350,950,3800,.mp4.urlset/master.m3u8&e=1797272907&s=uNLm14bGb0HUouZJa%2BN6Qw1MRnyZ9Ghyd13edhL9m3XCcnZuqQXNakmhvc5rftHlfBJCBAjv7s8XWAxy4%2BKsJTeZkHEYlfksUqZ%2FohKBAU8%3D
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [cdn8.1internet.tv]
+https://cdn8.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [1tv-live-gcore.servicecdn.ru]
+https://1tv-live-gcore.servicecdn.ru/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [1tv-live-gcore.servicecdn.ru]
+https://1tv-live-gcore.servicecdn.ru/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [cdn8.1internet.tv]
+https://cdn8.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [cdn2.1internet.tv]
+https://cdn2.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Первый канал (свой поиск)",Первый канал — эфир DASH [cdn2.1internet.tv]
+https://cdn2.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
