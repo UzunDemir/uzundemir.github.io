@@ -1,4 +1,4 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ChannelOne.ru" group-title="ok.ru (Первый канал)",Первый канал. Прямой эфир
 #EXTVLCOPT:http-referrer=https://ok.ru/video/1115050286838
-https://vsd269.okcdn.ru/hls/528984312566.m3u8/sig/IJwr1tmT6rg/expires/1797359602802/srcIp/95.65.92.176/urls/178.237.23.61/clientType/0/srcAg/CHROME/mid/1115050286838/video.m3u8?p
+https://vsd181.okcdn.ru/hls/528984312566.m3u8/sig/OIdPMp2N48A/expires/1798036304288/srcIp/95.65.92.176/urls/178.237.29.65/clientType/0/srcAg/CHROME/mid/1115050286838/video.m3u8?p
